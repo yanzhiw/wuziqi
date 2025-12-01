@@ -1,0 +1,7 @@
+[project]
+name = "wuziqi"
+version = "0.1.0"
+description = "一个使用 Python 开发的五子棋游戏，支持图形界面"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
